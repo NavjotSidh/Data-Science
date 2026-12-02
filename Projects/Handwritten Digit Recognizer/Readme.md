@@ -37,7 +37,7 @@ The model is much less sure about sloppy digits. The 5 on the right only gets ab
 1. Clone the repo and install the requirements
 
 ```
-git clone https://github.com/YOUR-USERNAME/Handwritten-Digit-Recognizer.git
+git clone https://github.com/NavjotSidh/Handwritten-Digit-Recognizer.git
 cd Handwritten-Digit-Recognizer
 pip install -r requirements.txt
 ```
